@@ -1,0 +1,8 @@
+name: promote
+on: workflow_dispatch
+jobs:
+  selection:
+    runs-on: ubuntu-latest
+    environment: production
+    steps:
+      - run: echo "deployed by ${{ github.actor }}"
